@@ -10,16 +10,19 @@ function N5Boot()
  local name=GetHeroName(h)
  if not name or GetGameVar("N5Bot_"..name)~="1" then return end
  N5Live=s
+ N6Start(s)
  print("N5_BOT ",name," ",s)
 end
 function Start() N5Boot() end
 N5Standard=UnitMove
 function UnitMove(n)
  if N5Live==-1 then N5Boot() end
+ if N5Live~=-1 then N6Begin(n) end
  if N5Live~=-1 and GetUnitSide(n)==N5Live then
   print("N5_TURN ",n)
   if IsCreature(n) then
    local r=NAct(n,N5Live)
+   if not r then N6Reserve(n) end
    return r
   end
   if IsHero(n) then

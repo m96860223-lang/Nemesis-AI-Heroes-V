@@ -7,13 +7,13 @@ using System.Runtime.InteropServices;
 using System.Threading;
 
 [assembly:System.Reflection.AssemblyTitle("Nemesis AI")]
-[assembly:System.Reflection.AssemblyVersion("0.5.1.0")]
-[assembly:System.Reflection.AssemblyFileVersion("0.5.1.0")]
-[assembly:System.Reflection.AssemblyInformationalVersion("0.5.1")]
+[assembly:System.Reflection.AssemblyVersion("0.6.0.0")]
+[assembly:System.Reflection.AssemblyFileVersion("0.6.0.0")]
+[assembly:System.Reflection.AssemblyInformationalVersion("0.6.0")]
 
 sealed class Setup : Form
 {
-    const string Title="Nemesis AI 0.5.1";
+    const string Title="Nemesis AI 0.6.0";
     readonly TextBox folder=new TextBox();
     readonly Label status=new Label();
     [DllImport("kernel32.dll")] static extern bool AttachConsole(uint id);

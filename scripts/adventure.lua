@@ -179,7 +179,7 @@ NU[176]={10,7,0,7,11,5,12,35,4,5,692,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 NU[177]={13,15,0,10,12,7,12,48,5,5,895,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0}
 NU[178]={19,19,0,20,25,7,10,120,6,2,2572,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0}
 NU[179]={28,28,0,35,50,6,10,235,7,1,5937,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0}
-NSpells={{1,4,48.0,8.0,23},{2,5,20.0,4.0,0},{3,5,11.0,11.0,23},{4,6,60.0,12.0,24},{9,18,12.0,12.0,25}}
+NSpells={{1,4,48.0,8.0,23,9,{{48.0,8.0},{56.0,8.0},{64.0,8.0},{72.0,8.0}}},{2,5,20.0,4.0,0,12,{{20.0,4.0},{30.0,6.0},{40.0,8.0},{50.0,10.0}}},{3,5,11.0,11.0,23,9,{{11.0,11.0},{14.0,14.0},{17.0,17.0},{20.0,20.0}}},{4,6,60.0,12.0,24,9,{{60.0,12.0},{72.0,12.0},{84.0,12.0},{96.0,12.0}}},{5,10,11.0,11.0,38,9,{{11.0,11.0},{14.0,14.0},{17.0,17.0},{20.0,20.0}}},{8,19,9.0,9.0,25,9,{{9.0,9.0},{12.0,12.0},{15.0,15.0},{20.0,20.0}}},{9,18,12.0,12.0,25,9,{{12.0,12.0},{17.0,17.0},{20.0,20.0},{40.0,40.0}}},{11,4,0.5,0.0,36,10,{{0.5,0.0},{0.35,0.0},{0.2,0.0},{0.0,0.0}}},{12,4,0.25,0.0,35,10,{{0.25,0.0},{0.3,0.0},{0.35,0.0},{0.4,0.0}}},{13,5,3.0,0.0,0,10,{{3.0,0.0},{4.0,0.0},{5.0,0.0},{6.0,0.0}}},{14,6,32.0,8.0,0,10,{{32.0,8.0},{32.0,8.0},{32.0,8.0},{32.0,8.0}}},{15,5,3.0,0.0,0,10,{{3.0,0.0},{6.0,0.0},{9.0,0.0},{12.0,0.0}}},{17,9,0.5,0.0,37,10,{{0.5,0.0},{0.7,0.0},{0.9,0.0},{1.0,0.0}}},{18,15,0.0,0.01,40,10,{{0.0,0.01},{0.0,0.02},{0.0,0.03},{0.0,0.03}}},{20,18,0.0,0.01,41,10,{{0.0,0.01},{0.0,0.03},{0.0,0.03},{0.0,0.03}}},{23,4,0.5,0.0,0,11,{{0.5,0.0},{0.65,0.0},{0.8,0.0},{1.0,0.0}}},{24,4,0.1,0.0,0,11,{{0.1,0.0},{0.2,0.0},{0.3,0.0},{0.4,0.0}}},{25,6,3.0,0.0,0,11,{{3.0,0.0},{6.0,0.0},{9.0,0.0},{12.0,0.0}}},{28,6,3.0,0.0,0,11,{{3.0,0.0},{6.0,0.0},{9.0,0.0},{12.0,0.0}}},{29,6,0.25,0.0,0,11,{{0.25,0.0},{0.4,0.0},{0.55,0.0},{0.7,0.0}}},{39,5,10.0,2.0,0,12,{{10.0,2.0},{20.0,4.0},{30.0,6.0},{40.0,8.0}}},{40,18,4.0,0.0,0,12,{{4.0,0.0},{5.0,0.0},{6.0,0.0},{7.0,0.0}}},{42,9,120.0,15.0,0,12,{{120.0,15.0},{160.0,20.0},{200.0,25.0},{240.0,30.0}}},{48,15,20.0,5.0,0,11,{{20.0,5.0},{40.0,10.0},{60.0,15.0},{240.0,30.0}}},{278,10,10.0,2.0,0,10,{{10.0,2.0},{20.0,2.0},{30.0,2.0},{50.0,2.0}}},{279,11,10.0,10.0,24,9,{{10.0,10.0},{14.0,14.0},{15.0,15.0},{30.0,30.0}}}}
 NPlan={}
 NPlan[0]={{5,1,0,{5,0,0,0,0,0,1000},{},0},{7,2,0,{0,0,0,0,0,0,1500},{{7,1}},1584},{7,1,0,{0,0,0,0,0,0,500},{},902},{8,1,3,{0,10,0,0,0,0,1200},{},1680},{8,2,3,{0,10,0,0,0,0,2700},{{8,1}},2388},{9,1,3,{10,10,0,0,0,0,1500},{{5,1}},2010},{9,2,3,{0,10,0,0,0,0,3000},{{9,1}},2870},{10,2,6,{10,10,5,0,0,0,4000},{{10,1}},3580},{10,1,6,{10,10,5,0,0,0,2500},{},2620},{11,2,9,{5,5,3,3,3,3,8000},{{11,1}},4461},{11,1,9,{5,5,2,2,2,2,3000},{{6,1}},3258},{12,2,12,{20,0,0,15,0,0,9000},{{12,1}},5040},{13,2,15,{0,20,0,0,0,10,12000},{{13,1}},6153},{13,1,15,{0,15,0,0,0,10,10000},{{11,1}},4866},{1,3,12,{10,10,0,0,0,0,5000},{{1,2}},0},{1,2,9,{5,5,0,0,0,0,5000},{{1,1}},0},{1,1,6,{5,5,0,0,0,0,5000},{},0},{6,1,3,{5,5,0,0,0,0,2000},{},0},{6,2,3,{5,5,1,1,1,1,1000},{{6,1}},0},{6,3,3,{5,5,2,2,2,2,1000},{{6,2}},0},{6,4,3,{5,5,3,3,3,3,1000},{{6,3}},0},{6,5,3,{5,5,5,5,5,5,1000},{{6,4}},0},{2,1,0,{5,0,0,0,0,0,500},{},0},{2,2,0,{0,5,0,0,0,0,5000},{{2,1}},0},{4,1,0,{5,0,0,0,0,0,500},{},0},{0,4,15,{0,0,0,0,0,0,10000},{{0,3}},0},{0,3,9,{0,0,0,0,0,0,5000},{{0,2}},0},{0,2,3,{0,0,0,0,0,0,2000},{{0,1}},0},{0,1,0,{0,0,0,0,0,0,0},{},0}}
 NPlan[1]={{5,1,0,{5,0,0,0,0,0,1000},{},0},{7,2,0,{5,0,0,0,0,0,900},{{7,1}},1690},{7,1,0,{5,0,0,0,0,0,300},{},1000},{8,1,3,{5,5,0,0,0,0,1100},{},1719},{8,2,3,{10,5,0,2,0,0,2000},{{8,1}},2799},{9,1,6,{12,5,0,0,0,0,1500},{},2163},{9,2,6,{15,0,0,0,0,5,2000},{{9,1}},3031},{10,1,9,{0,10,0,3,0,3,1500},{{6,1}},2540},{10,2,9,{0,10,0,5,0,5,4000},{{10,1}},3384},{11,2,9,{5,5,0,5,0,10,6000},{{11,1}},4323},{11,1,9,{5,0,0,5,0,5,2000},{},3216},{12,2,12,{10,0,0,7,5,5,8000},{{12,1}},3986},{12,1,12,{15,0,0,5,5,3,4000},{},3434},{13,1,15,{5,5,0,15,0,15,8000},{},4942},{13,2,15,{5,5,0,10,0,10,10000},{{13,1}},6028},{1,3,15,{10,10,0,0,0,0,5000},{{1,2}},0},{1,2,9,{5,5,0,0,0,0,5000},{{1,1}},0},{1,1,6,{5,5,0,0,0,0,5000},{},0},{6,1,3,{5,5,0,0,0,0,2000},{},0},{6,2,3,{5,5,1,1,1,1,1000},{{6,1}},0},{6,3,3,{5,5,2,2,2,2,1000},{{6,2}},0},{6,4,3,{5,5,3,3,3,3,1000},{{6,3}},0},{6,5,3,{5,5,5,5,5,5,1000},{{6,4}},0},{2,1,0,{5,0,0,0,0,0,500},{},0},{2,2,0,{0,5,0,0,0,0,5000},{{2,1}},0},{4,1,0,{5,0,0,0,0,0,500},{},0},{0,4,15,{0,0,0,0,0,0,10000},{{0,3}},0},{0,3,9,{0,0,0,0,0,0,5000},{{0,2}},0},{0,2,3,{0,0,0,0,0,0,2000},{{0,1}},0},{0,1,0,{0,0,0,0,0,0,0},{},0}}
@@ -579,6 +579,14 @@ function NEValue(row,hero,p,day,need,x,y,z)
  if not NETrue(IsObjectExists(name)) or not NETrue(IsObjectVisible(p,name)) then return 0 end
  local u,v,w=GetObjectPosition(name)
  if not u or not v or w~=z then return 0 end
+ if NRoster and NRoster[p] then
+  local k=1
+  while NRoster[p][k] do
+   local unit=NRoster[p][k]
+   if unit.h==hero and NRiskAt(u,v,w,unit.power) then return 0 end
+   k=k+1
+  end
+ end
  local d=(x-u)*(x-u)+(y-v)*(y-v)
  local weight=1
  if row[3]==1 then
@@ -735,6 +743,15 @@ function NBook(hero)
   SetGameVar(key..id,state)
   i=i+1
  end
+ local school=9
+ while school<=12 do
+  local rank=0
+  if GetHeroSkillMastery then rank=GetHeroSkillMastery(hero,school) or 0 end
+  if rank<0 then rank=0 end
+  if rank>3 then rank=3 end
+  SetGameVar(key.."rank"..school,""..rank)
+  school=school+1
+ end
  SetGameVar(key.."power",""..GetHeroStat(hero,STAT_SPELL_POWER))
 end
 -- Forecast14. 16 paired army measures. The weekly estimate assumes full reinforcement.
@@ -817,14 +834,21 @@ function NWin(own,enemy,growth,other,day,us,them)
  local y=enemy+other
  return own/(own+enemy),x/(x+y)
 end
--- Single-player only. No army edits, travel commands or free resources.
+-- Single-player only. No army edits. Military and collection priorities are separate.
+-- Only the party confirmed by the host API or the fixed role map is eligible.
 NOrders={}
 NStand={}
 NSeen={}
+NCommand={}
+NLeader={}
+NRoster={}
+NEnemies={}
+NReserved={}
+NRole={}
 function NComputer(p)
  if p~=1 and p~=2 then return nil end
- if N3FixedHosts==1 then return p==2 end
  if IsAIPlayer then return NETrue(IsAIPlayer(p)) end
+ if N3FixedHosts==1 then return p==2 end
  return nil
 end
 function NRange(h,x,y,z)
@@ -833,72 +857,125 @@ function NRange(h,x,y,z)
  return (x-a)*(x-a)+(y-b)*(y-b)
 end
 function NPressure(now,later,d,day,stay,home,ratio)
- if ratio<0.63 or now<0.32 then return 0 end
- local required=0.56
- if d<=100 then required=0.48 end
- if d<=36 then required=0.45 end
+ if ratio<0.76 or now<0.47 then return 0 end
+ local required=0.55
+ if d<=100 then required=0.52 end
+ if d>576 then required=0.65 end
  if stay then required=required-0.03 end
  if home then required=required-0.05 end
- if day>=6 and now>later+0.07 then required=required-0.03 end
+ if day>=6 and now>later+0.07 then required=required-0.02 end
  if now<required then return 0 end
- if d<=100 and now>=0.60 and ratio>=0.8 then return 2 end
+ -- Priority 2 ignores native risk assessment. Reserve it for clear local wins.
+ if d<=36 and now>=0.83 and ratio>=1.55 then return 2 end
  return 1
 end
-function NChase(hero,p,enemy,us,x,y,z)
- local candidates=GetPlayerHeroes(enemy)
- local i=0
- if not candidates or us[1][1]<=0 then return nil,0,nil end
- if not candidates[0] then i=1 end
- local choice=nil
- local rank=0
- local best=-9999
- local hold=nil
- local today=GetDate(DAY_OF_WEEK)
+function NFront(p)
+ local team={}
  local town="N2town"..p
- while candidates[i] do
-  local h=candidates[i]
+ local enemyTown="N2town"..(3-p)
+ if NETrue(IsObjectVisible(p,town)) and GetObjectOwner(town)==p then team.home=town end
+ if NETrue(IsObjectVisible(p,enemyTown)) and GetObjectOwner(enemyTown)==3-p then team.goal=enemyTown end
+ local list=GetPlayerHeroes(3-p)
+ local i=0
+ local j=1
+ NEnemies={}
+ if not list then return team end
+ if not list[0] then i=1 end
+ while list[i] do
+  local h=list[i]
   if NETrue(IsObjectVisible(p,h)) then
-   local d=NRange(h,x,y,z)
-   if d<=576 then
-    local them=NProfile(h)
-    local power=them[1][1]
-    if power>0 then
-     local now,later=NWin(us[1][1],power,0,0,today,us,them)
-     local hx,hy,hz=GetObjectPosition(h)
-     local home=GetObjectOwner(town)==p and NRange(town,hx,hy,hz)<=81
-     local stay=NOrders[hero]==h
-     local pr=NPressure(now,later,d,today,stay,home,us[1][1]/power)
-     local value=now*300-d
-     if home then value=value+190 end
-     if stay then value=value+35 end
-     print("N5_RISK ",hero," ",h," ",now," ",d," ",pr)
-     if pr>0 and value>best then
-      best=value choice=h rank=pr hold=nil
-      if d<=64 and now>=0.54 then hold=h end
-     end
-    end
+   local x,y,z=GetObjectPosition(h)
+   if x and y and z then
+    local enemy={name=h,x=x,y=y,z=z,home=99999}
+    if team.home then enemy.home=NRange(team.home,x,y,z) end
+    NEnemies[j]=enemy
+    j=j+1
    end
   end
   i=i+1
  end
- return choice,rank,hold
+ return team
 end
-function NHero(hero,p,day)
- if GetObjectOwner(hero)~=p or not NComputer(p) then return end
- if not NSeen[hero] then
-  SetGameVar("N5Bot_"..hero,"1")
-  NSeen[hero]=1
+function NEnemyProfile(e)
+ if not e.army then e.army=NProfile(e.name) end
+ return e.army
+end
+function NRiskAt(x,y,z,power)
+ local i=1
+ while NEnemies[i] do
+  local e=NEnemies[i]
+  if e.z==z and (e.x-x)*(e.x-x)+(e.y-y)*(e.y-y)<=36 then
+   local foe=NEnemyProfile(e)
+   if foe[1][1]<=0 or foe[1][1]>power*0.90 then return 1 end
+  end
+  i=i+1
  end
- local us=NProfile(hero)
- print("N5_HERO ",hero," ",p," ",us[1][1]," ",day)
- local x,y,z=GetObjectPosition(hero)
- if not x or not y or not z then return end
- local other=3-p
- local target,rank,hold=NChase(hero,p,other,us,x,y,z)
- local town="N2town"..other
- if not target and us[1][1]>0 and NETrue(IsObjectVisible(p,town)) and GetObjectOwner(town)==other and NRange(town,x,y,z)<=256 then
-  target=town rank=1
+ return nil
+end
+function NAssess(unit,e,today)
+ local d=(e.x-unit.x)*(e.x-unit.x)+(e.y-unit.y)*(e.y-unit.y)
+ if e.z~=unit.z or d>784 then return nil end
+ local them=NEnemyProfile(e)
+ local power=them[1][1]
+ if power<=0 then return nil end
+ local ratio=unit.power/power
+ local now,later=NWin(unit.power,power,0,0,today,unit.army,them)
+ local stay=NOrders[unit.h]==e.name
+ local home=e.home<=100
+ local rank=NPressure(now,later,d,today,stay,home,ratio)
+ if rank==0 then return nil end
+ if not unit.main and (d>100 or now<0.64 or ratio<1.10) then return nil end
+ if not home and d>144 and ratio>6 then return nil end
+ -- Finishing an exposed army matters more than chasing an isolated straggler.
+ local score=now*240-0.42*d+330/(1+ratio)
+ if home then score=score+600-e.home*2 end
+ if stay then score=score+55 end
+ local hold=nil
+ if unit.main and d<=36 and ratio>=1.18 and (now>=0.75 or (home and now>=0.68)) then hold=e.name end
+ return {name=e.name,rank=rank,score=score,hold=hold,home=home}
+end
+function NObjective(unit,team)
+ if not unit.x or not unit.y or not unit.z or unit.power<=0 or unit.scout then return nil end
+ local best=nil
+ local emergency=nil
+ local today=GetDate(DAY_OF_WEEK)
+ local i=1
+ while NEnemies[i] do
+  local e=NEnemies[i]
+  if unit.main and e.home<=100 and e.z==unit.z then emergency=1 end
+  if not NReserved[e.name] then
+   local attack=NAssess(unit,e,today)
+   if attack and (not best or (attack.home and not best.home) or (attack.home==best.home and attack.score>best.score)) then best=attack end
+  end
+  i=i+1
  end
+ if not unit.main then return best end
+ if emergency then
+  -- Rally at the town rather than force an unfavorable open-field intercept.
+  if best and best.home then return best end
+  if NRange(team.home,unit.x,unit.y,unit.z)<=784 then
+   return {name=team.home,rank=1}
+  end
+ end
+ if team.goal and not emergency then
+  local d=NRange(team.goal,unit.x,unit.y,unit.z)
+  if d<=484 then
+   local x,y,z=GetObjectPosition(team.goal)
+   local score=315-d*0.35
+   if NOrders[unit.h]==team.goal then score=score+55 end
+   if (not best or best.score<score) and not NRiskAt(x,y,z,unit.power) then
+    return {name=team.goal,rank=1}
+   end
+  end
+ end
+ return best
+end
+function NApply(hero,p,day,order)
+ if not NComputer(p) or GetObjectOwner(hero)~=p then return end
+ local target=nil
+ local hold=nil
+ local rank=0
+ if order then target=order.name hold=order.hold rank=order.rank end
  local old=NOrders[hero]
  if old and old~=target and NETrue(IsObjectExists(old)) then SetAIHeroAttractor(old,hero,0) end
  local previous=NStand[hero]
@@ -908,12 +985,66 @@ function NHero(hero,p,day)
  end
  NStand[hero]=hold
  NOrders[hero]=target
- if target then
-  SetAIHeroAttractor(target,hero,rank)
-  print("N5_TARGET ",hero," ",target," ",rank)
- end
+ local last=NCommand[hero]
  NEconomy(hero,p,day,target)
- NBook(hero)
+ if target then
+  NReserved[target]=hero
+  if old~=target or not last or last.rank~=rank or last.day~=day then
+   SetAIHeroAttractor(target,hero,rank)
+   NCommand[hero]={rank=rank,day=day}
+   print("N5_TARGET ",hero," ",target," ",rank)
+  end
+ else NCommand[hero]=nil end
+end
+function NGroup(p,list)
+ local units={}
+ local names={}
+ local i=0
+ if not list[0] then i=1 end
+ local k=1
+ local strongest=nil
+ local incumbent=nil
+ while list[i] do
+  local h=list[i]
+  if GetObjectOwner(h)==p and not names[h] then
+   local army=NProfile(h)
+   local x,y,z=GetObjectPosition(h)
+   local u={h=h,army=army,x=x,y=y,z=z,power=army[1][1]}
+   if not strongest or u.power>strongest.power then strongest=u end
+   if h==NLeader[p] then incumbent=u end
+   units[k]=u names[h]=1 k=k+1
+   if not NSeen[h] then SetGameVar("N5Bot_"..h,"1") NSeen[h]=1 end
+   NBook(h)
+  end
+  i=i+1
+ end
+ -- Drop departed heroes without issuing commands to the new owner.
+ local previous=NRoster[p]
+ i=1
+ while previous and previous[i] do
+  local h=previous[i].h
+  if not names[h] then
+   local claim=NEOrders[h]
+   if claim and NEClaims[claim] and NEClaims[claim][1]==h then NEClaims[claim]=nil end
+   SetGameVar("N5Bot_"..h,"0")
+   NSeen[h]=nil NOrders[h]=nil NEOrders[h]=nil NRole[h]=nil NStand[h]=nil NCommand[h]=nil
+  end
+  i=i+1
+ end
+ NRoster[p]=units
+ if not strongest then NLeader[p]=nil return units,nil end
+ if incumbent and incumbent.power>=strongest.power*0.90 then strongest=incumbent end
+ strongest.main=1
+ NLeader[p]=strongest.h
+ i=1
+ while units[i] do
+  local u=units[i]
+  NRole[u.h]="support"
+  if u.main then NRole[u.h]="main"
+  elseif u.power<0.55*strongest.power then u.scout=1 NRole[u.h]="scout" end
+  i=i+1
+ end
+ return units,strongest
 end
 function NTick(day)
  local p=1
@@ -922,9 +1053,16 @@ function NTick(day)
    NBudget(p,day)
    local list=GetPlayerHeroes(p)
    if list then
-    local i=0
-    if not list[0] then i=1 end
-    while list[i] do NHero(list[i],p,day) i=i+1 end
+    local units,main=NGroup(p,list)
+    local team=NFront(p)
+    NReserved={}
+    if main then NApply(main.h,p,day,NObjective(main,team)) end
+    local i=1
+    while units[i] do
+     local u=units[i]
+     if not u.main then NApply(u.h,p,day,NObjective(u,team)) end
+     i=i+1
+    end
    end
   end
   p=p+1

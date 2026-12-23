@@ -126,22 +126,23 @@ for i,one in ipairs(presets) do
    DoStart()
    assert(N5Live==side)
    for situation=0,2 do
-    mode=situation NShotsUsed={} NCastHistory={}
+    mode=situation NShotsUsed={} N6Uncertain={} NCastHistory={} N6Clock={} N6Duration={}
     for _,a in pairs(groups[side]) do
      current=a calls=0
      local result=UnitMove(current)
      if result then assert(calls==1) else assert(calls==0) native=native+1 end
      if result and NShotsUsed[a] then
+      local tick=N6Clock[a]
       local first=last
-      assert(NShotsUsed[a]==1)
+      assert(NShotsUsed[a]==1+NU[GetCreatureType(a)][15])
       -- Rewind the shooter's ammo. A control replay must select the same stack.
       -- The next replay changes only the contribution of the network.
       for trial=1,2 do
        if trial==2 then NNetwork=zero end
-       calls=0 NShotsUsed[a]=nil last=nil
+       calls=0 NShotsUsed[a]=nil last=nil N6Clock[a]=tick-1
        local before=shoot
        assert(UnitMove(current) and calls==1 and shoot==before+1)
-       assert(NShotsUsed[a]==1)
+       assert(NShotsUsed[a]==1+NU[GetCreatureType(a)][15])
        shoot=before
        if trial==1 then assert(first==last) end
       end
