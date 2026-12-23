@@ -1,0 +1,11 @@
+*.pak
+*.exe
+*.h5u
+*.h5m
+*.xdb
+*.dll
+*.log
+*.zip
+__pycache__/
+*.pyc
+*.tmp
